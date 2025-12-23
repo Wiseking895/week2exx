@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Practice</title>
+</head>
+<body>
+
+    <h2>JavaScript Function and Loop Example</h2>
+
+    <script>
+        // Array example
+        let teamMembers = ["Daniel", "Kwame", "Sarah", "Linda", "Joseph"];
+
+        for (let x = 0; x < teamMembers.length; x++) {
+            console.log(teamMembers[x]);
+        }
+
+        if (teamMembers.length >= 5) {
+            console.log("The team has five or more members");
+        } else {
+            console.log("The team has less than five members");
+        }
+
+        // Function example
+        function calculateTotal(a, b, c) {
+            return a + b + c;
+        }
+
+        let total = calculateTotal(5, 10, 15);
+        console.log("Total:", total);
+    </script>
+
+</body>
+</html>
